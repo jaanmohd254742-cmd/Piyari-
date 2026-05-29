@@ -1,0 +1,8 @@
+{
+  "name": "Piyari",
+  "description": "A clean, modern offline-first Product List and Inventory Manager application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
